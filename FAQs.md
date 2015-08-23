@@ -1,7 +1,5 @@
 # FAQs
 
-<hr>
-
 ## Help - I can't hear any sound!
 
 See [Getting Started](QuickStartGuide)
