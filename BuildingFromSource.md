@@ -1,5 +1,3 @@
-# Building from source
-
 ## Prerequisites
 
 In order to successfully compile amsynth you will need the following development packages installed:
