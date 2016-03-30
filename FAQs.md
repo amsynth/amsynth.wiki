@@ -2,6 +2,18 @@
 
 See [Getting Started](QuickStartGuide)
 
+## How do I assign MIDI controllers to parameters? (MIDI Learn)
+
+Right-click on a parameter controls in amsynth's GUI to show the MIDI Learn dialog.
+
+![](https://cloud.githubusercontent.com/assets/1618352/13503430/a6e3ebf6-e16f-11e5-8119-3399cb257dcf.png)
+
+Move a controller on your MIDI device to automatically select it in the dialog, or use the drop-down selector.
+
+The MIDI controller assignment is saved in a simple text file `$HOME/.amSynthControllersrc`
+
+**Note**: this option is not currently available in the plug-in versions.
+
 ## Why doesn't the "Virtual Keyboard" menu item work?
 
 This menu item launches an external program called **`vkeybd`** - please make sure `vkeybd` is installed.
