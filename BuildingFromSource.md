@@ -11,7 +11,7 @@ In order to successfully compile amsynth you will need the following development
 
 On debian-based systems, you can install the required packages with the following command:
 
-    sudo apt-get install autoconf automake libtool pkg-config libgtk2.0-dev libgtkmm-2.4-dev libjack-jackd2-dev libasound-dev liblash-compat-dev dssi-dev liblo-dev libsndfile-dev
+    sudo apt-get install autoconf automake libtool pkg-config libgtk2.0-dev libgtkmm-2.4-dev libjack-jackd2-dev libasound2-dev liblash-compat-dev dssi-dev liblo-dev libsndfile-dev
 
 ## Build & Install
 
