@@ -26,7 +26,7 @@ In this example I will be using [QJackCtl](http://qjackctl.sourceforge.net/) to 
 
  - Press the **Start** button. If there is an error message, then check your configuration.
 
-![](http://wiki.amsynth.googlecode.com/git/amsynth_jack_step1.png)
+![](amsynth_jack_step1.png)
 
 ### 2. Start amsynth
 
@@ -48,4 +48,4 @@ In this example I will be using [QJackCtl](http://qjackctl.sourceforge.net/) to 
 
  - Play some notes on your keyboard, and you should hear some sound! If not, then go back a step and try connecting any other MIDI capture ports available on your system.
 
-![](http://wiki.amsynth.googlecode.com/git/amsynth_jack_step2.png)
+![](amsynth_jack_step2.png)
