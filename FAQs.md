@@ -30,7 +30,15 @@ You can run the amsynth DSSI or LV2 plug-in from a command-line host program lik
 
 With the latest code, you can also run the amsynth application in a GUI-less mode, like so:
 
+    $ amsynth -x
+
+or
+
     $ AMSYNTH_NO_GUI=1 amsynth
+
+You can also build amsynth without GUI support with
+
+    ./configure --without-gui
 
 ## Qtractor crashes when I try to open the amsynth LV2 plug-in
 
