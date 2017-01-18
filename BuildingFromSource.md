@@ -1,8 +1,12 @@
-## Prerequisites
+## Build dependencies
 
 In order to successfully compile amsynth you will need the following development packages installed:
   * GTK 2.20.0 or later
   * gtkmm 2.6.0 or later
+  * GNU gettext & intltool
+  * pandoc
+
+The following packages are optional but recommended:
   * liblo and DSSI (optional)
   * JACK (optional) for audio output
   * ALSA (optional) for midi & audio
@@ -11,7 +15,8 @@ In order to successfully compile amsynth you will need the following development
 
 On debian-based systems, you can install the required packages with the following command:
 
-    sudo apt-get install autoconf automake libtool pkg-config libgtk2.0-dev libgtkmm-2.4-dev libjack-jackd2-dev libasound2-dev liblash-compat-dev dssi-dev liblo-dev libsndfile-dev
+    sudo apt-get install autoconf automake libtool pkg-config libgtk2.0-dev libgtkmm-2.4-dev libjack-jackd2-dev \
+                         libasound2-dev liblash-compat-dev dssi-dev liblo-dev libsndfile-dev intltool pandoc
 
 ## Build & Install
 
