@@ -18,7 +18,7 @@ On Debian-based systems, you can install the required packages with the followin
     sudo apt-get install \
         autoconf automake libtool pkg-config libgtk2.0-dev libgtkmm-2.4-dev \
         libjack-jackd2-dev libasound2-dev liblash-compat-dev dssi-dev liblo-dev \
-        libsndfile-dev intltool pandoc
+        libsndfile-dev intltool pandoc autopoint
 
 ## Build & Install
 
