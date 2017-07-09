@@ -2,8 +2,8 @@
 
 In order to successfully compile amsynth you will need the following development packages installed:
   * GTK 2.20.0 or later
-  * gtkmm 2.6.0 or later
   * GNU gettext & intltool
+  * GNU make
   * pandoc
 
 The following packages are optional but recommended:
@@ -36,6 +36,15 @@ On Debian-based systems, you can install the required packages with the followin
     ./configure
     make
     sudo make install
+
+----
+
+## Build on FreeBSD / TrueOS
+
+Install GNU make (`gmake`) and use instead of BSD make, otherwise you will get the following build error:
+```
+make: don't know how to make data/amsynth.appdata.xml. stop
+```
 
 ----
 
