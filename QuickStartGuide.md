@@ -4,7 +4,7 @@
 
 Many Linux distributions include amsynth in their package repositories. This is definitely the easiest way to get up and running, although probably will not get you the latest version of amsynth.
 
-~For those of you running Ubuntu, you can get more recent builds of amsynth though the [amsynth PPA](https://code.launchpad.net/~nick-nickdowell/+archive/ubuntu/amsynth-develop).
+For those of you running Ubuntu, you can get more recent builds of amsynth though the [amsynth PPA](https://code.launchpad.net/~nick-nickdowell/+archive/ubuntu/amsynth-develop).
 
 For those of you who are comfortable using build tools, I recommend [building and installing amsynth from source](BuildingFromSource).
 
