@@ -2,7 +2,9 @@
 
 ## Linux
 
-Many Linux distributions include amsynth in their package repositories. This is definitely the easiest way to get up and running, although probably will not get you the latest version of amsynth.
+Many Linux distributions include amsynth in their package repositories. This is definitely the easiest way to get up and running, although  will not always get you the latest version of amsynth.
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/amsynth.svg)](https://repology.org/project/amsynth/versions)
 
 For those of you running Ubuntu, you can get more recent builds of amsynth though the [amsynth PPA](https://code.launchpad.net/~nick-nickdowell/+archive/ubuntu/amsynth-develop).
 
