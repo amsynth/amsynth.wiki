@@ -1,6 +1,7 @@
 ## Build dependencies
 
 In order to successfully compile amsynth you will need the following development packages installed:
+  * Autoconf, automake, and the GNU Autoconf Archive
   * GTK 2.20.0 or later
   * GNU gettext & intltool
   * GNU make
@@ -16,14 +17,14 @@ The following packages are optional but recommended:
 On Debian-based systems, you can install the required packages with the following command:
 
     sudo apt-get install \
-        autoconf automake libtool pkg-config libgtk2.0-dev \
+        autoconf autoconf-archive automake libtool pkg-config libgtk2.0-dev \
         libjack-jackd2-dev libasound2-dev liblash-compat-dev dssi-dev liblo-dev \
-        libsndfile-dev intltool pandoc autopoint
+        intltool pandoc autopoint
 
 ## Build & Install
 
-    tar -xzvf amsynth-1.8.0.tar.gz
-    cd amsynth-1.8.0
+    tar -xzvf amsynth-1.10.0.tar.gz
+    cd amsynth-1.10.0
     ./configure
     make
     sudo make install
