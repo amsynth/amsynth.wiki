@@ -12,7 +12,6 @@ The following packages are optional but recommended:
   * JACK (optional) for audio output
   * ALSA (optional) for midi & audio
   * LASH (optional)
-  * libsndfile (optional) for the .WAV file output ability
 
 On Debian-based systems, you can install the required packages with the following command:
 
