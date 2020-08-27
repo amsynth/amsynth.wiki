@@ -1,7 +1,6 @@
 ## Build dependencies
 
 In order to successfully compile amsynth you will need the following development packages installed:
-  * Autoconf, automake, and the GNU Autoconf Archive
   * GTK 2.20.0 or later
   * GNU gettext & intltool
   * GNU make
