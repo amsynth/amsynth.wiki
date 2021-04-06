@@ -44,12 +44,3 @@ Install GNU make (`gmake`) and use instead of BSD make, otherwise you will get t
 ```
 make: don't know how to make data/amsynth.appdata.xml. stop
 ```
-
-----
-
-## Build on Mac OS X
-
-First, install gtk and other dependencies using [homebrew](http://brew.sh/)
-
-    PKG_CONFIG_PATH=/opt/X11/lib/pkgconfig ./configure --with-lv2=no CFLAGS='-g -O0' \
-        LDFLAGS='-framework CoreFoundation -framework CoreAudio -framework CoreMIDI'
