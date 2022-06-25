@@ -10,7 +10,6 @@ The following packages are optional but recommended:
   * liblo and DSSI (optional)
   * JACK (optional) for audio output
   * ALSA (optional) for midi & audio
-  * LASH (optional)
 
 On Debian-based systems, you can install the required packages with the following command:
 
@@ -28,6 +27,8 @@ On Debian-based systems, you can install the required packages with the followin
     sudo make install
 
 ## Build & Install from Git repository
+
+To build from a Git checkout you will also need GNU Autoconf, Automake, and the [Autoconf Archive](https://www.gnu.org/software/autoconf-archive/) (`autoconf-archive` package) installed.
 
     git clone https://github.com/amsynth/amsynth.git
     cd amsynth
